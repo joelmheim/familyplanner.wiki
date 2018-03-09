@@ -3,7 +3,7 @@ Welcome to the familyplanner wiki!
 
 Forslag til datastruktur
 
-    `_getEvents() {
+    _getEvents() {
         //ToDo - replace with request to API
         const eventList = [
             {eid:'1',
@@ -24,4 +24,4 @@ Forslag til datastruktur
            return(<aEvent
                 key={aevent.eid} actor='dummy'/>);
          });
-     }`
+     }
