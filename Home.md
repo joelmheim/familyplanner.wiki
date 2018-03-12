@@ -6,18 +6,18 @@ Forslag til datastruktur
     _getEvents() {
         //ToDo - replace with request to API
         const eventList = [
-            {eid:'1',
-              actor: {pid:1, name: 'Emma', avatarUrl:'./images/avatar1.jpeg' },
-              helper: {pid:2, name: 'Marita',avatarUrl:'./images/avatar3.jpeg'},
-              start: {type: Date, iso: '2018-08-22T18:10:00.000Z'},
-              end: {type: Date, iso: '2018-08-22T19:30:00.000Z'},
-              activity: {type: 'fotballtrening', location: 'Ranheim'}
+            {_id:'1',
+              actor: {_id:'1', name: 'Emma', image:'./images/emma.jpeg' },
+              helper: {_id:'2', name: 'Marita', image:'./images/marita.jpeg'},
+              start: '2018-08-22T16:10:00.000Z',
+              end: '2018-08-22T17:30:00.000Z',
+              activity: {name: 'Fotballtrening', location: 'Ranheim'}
             },
-            {eid:'2',
-              actor: {pid:3, name: 'Sondre', avatarUrl:'./images/avatar2.jpeg' },
-              start: {type: Date, iso: '2018-08-23T18:10:00.000Z'},
-              end: {type: Date, iso: '2018-08-23T19:30:00.000Z'},
-              activity: {type: 'fotballtrening', location: 'Molde'}
+            {_id:'2',
+              actor: {_id:'3', name: 'Sondre', image:'./images/avatar2.jpeg' },
+              start: '2018-08-23T16:10:00.000Z',
+              end: '2018-08-23T17:30:00.000Z',
+              activity: {name: 'Fotballtrening', location: 'Molde'}
             }];
 
          return eventList.map( (aevent)=>{
